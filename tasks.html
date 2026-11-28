@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Management</title>
+
+    <link rel="stylesheet" href="tasks.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="page-header">
+            <div>
+                <h1>Task Management</h1>
+                <p>Organize your activities and keep track of your progress.</p>
+            </div>
+
+            <div class="current-date" id="currentDate"></div>
+        </header>
+
+        <!-- Summary Section -->
+
+        <section class="summary-section">
+
+            <div class="summary-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="summary-card completed-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="summary-card pending-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="summary-card missed-card">
+                <h3>Missed</h3>
+                <p id="missedTasks">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Scheduled Activities -->
+
+        <section class="task-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Scheduled Activities</h2>
+                    <p>Activities planned according to your timetable.</p>
+                </div>
+
+                <button id="addActivityButton" class="add-button">
+                    + Add Activity
+                </button>
+            </div>
+
+            <div id="scheduledList" class="task-list"></div>
+
+        </section>
+
+
+        <!-- Additional Tasks -->
+
+        <section class="task-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Additional Tasks</h2>
+                    <p>Other tasks that you want to complete.</p>
+                </div>
+
+                <button id="addAdditionalButton" class="add-button">
+                    + Add Task
+                </button>
+            </div>
+
+            <div id="additionalList" class="task-list"></div>
+
+        </section>
+
+    </div>
+
+    <script src="tasks.js"></script>
+
+</body>
+</html>
